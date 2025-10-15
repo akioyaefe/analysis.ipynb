@@ -1,0 +1,11 @@
+Student_ID,Name,Course,Score,Study_Hours,Completed
+1,Alice,Math,85,10,Yes
+2,Bob,Science,78,7,No
+3,Favour,English,92,12,Yes
+4,Kate,Math,88,9,Yes
+5,John,Science,74,6,No
+6,Mary,English,81,8,Yes
+7,David,Math,90,11,Yes
+8,Grace,Science,69,5,No
+9,Peter,English,95,13,Yes
+10,Sarah,Math,82,7,Yes
